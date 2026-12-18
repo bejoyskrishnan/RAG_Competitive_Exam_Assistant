@@ -94,8 +94,8 @@ Interview:
 ### Installation
 ```bash
 # 1. Clone the repository
-git clone https://github.com/NisargKadam/rag-fitness-agent.git
-cd rag-fitness-agent
+git clone https://github.com/bejoyskrishnan/RAG_Competitive_Exam_Assistant.git
+cd rag-competitive-exam
 
 # 2. Create virtual environment
 python -m venv venv
@@ -220,18 +220,19 @@ rag_fitness_agent/
 python -m app.main
 ```
 ```
-❓ Your question: How much protein in cottage cheese?
+❓ Your question: what is the date of civil service exam
 
 💡 Answer:
-1 cup of 1% milkfat cottage cheese contains 28 grams of protein.
+The UPSC Civil Services Preliminary Exam for 2027 is scheduled for 23 May 2027 (Sunday), and the Mains exam will begin on 20 August 2027. (According to [UPSC Civil Service Exam.pdf, Page: 1]).
 
 📚 Sources:
-📄 Nutrition_Guide.pdf (pages: 1, 4, 6)
+📄 UPSC Civil Service Exam.pdf (pages: 1)
+📄 indian_civil_services_faq.pdf (pages: 1)
 ```
 
 ### Testing Grounding
 ```bash
-❓ Your question: What is quantum physics?
+❓ Your question: who is sachin tendulkar
 
 💡 Answer:
 I don't have information about that in the provided documents.
@@ -370,26 +371,6 @@ Add PDFs to `data/pdfs/` folder
 
 ---
 
-## 🚀 Next Steps
-
-### For Beginners
-1. Complete [STUDENT_GUIDE.md](STUDENT_GUIDE.md) assignments
-2. Test with your own documents
-3. Try all 4 chunking strategies
-
-### For Intermediate Users
-1. Switch to [Ollama](https://ollama.ai) (100% local, no API costs)
-2. Add web interface (Streamlit/FastAPI)
-3. Implement query history
-
-### For Advanced Users
-1. Deploy to Azure/AWS
-2. Add multi-modal support (images + text)
-3. Build multi-agent workflows
-4. Create evaluation framework
-
----
-
 ## 📚 Resources
 
 - [LangChain Documentation](https://python.langchain.com/)
@@ -425,17 +406,8 @@ AI Engineer
 
 ## 🙏 Acknowledgments
 
-- Built for **AI Builder Bootcamp** students
 - Powered by [LangChain](https://langchain.com/) and [OpenAI](https://openai.com/)
 - Inspired by real-world enterprise RAG implementations
-
----
-
-## 📞 Support
-
-- 📧 Issues: [GitHub Issues](https://github.com/NisargKadam/rag-fitness-agent/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/NisargKadam/rag-fitness-agent/discussions)
-- 📺 Video tutorials: [YouTube Playlist](https://youtube.com/@cognithicai)
 
 ---
 
@@ -446,5 +418,4 @@ If this project helped you learn RAG systems, please ⭐ star the repository!
 ---
 
 **Happy Learning! 🚀**
-
 
