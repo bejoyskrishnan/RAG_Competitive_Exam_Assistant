@@ -1,5 +1,5 @@
 
-# 🏋️ RAG Fitness Agent - Complete RAG System Tutorial
+# 🏋️ RAG Competitive exam notification and syllabus assistant
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![LangChain](https://img.shields.io/badge/LangChain-0.3-green.svg)](https://python.langchain.com/)
@@ -7,7 +7,7 @@
 
 > **A production-ready Retrieval-Augmented Generation (RAG) system built for AI Builder Bootcamp students**
 
-Built by **Nisarg Kadam** | AI Trainer & Educator | [LinkedIn](https://linkedin.com/in/nisargkadam) | [YouTube](https://youtube.com/@cognithicai)
+Built by **Bejoy** | Student
 
 ---
 
@@ -25,17 +25,26 @@ A complete RAG system that answers questions from your own documents with:
 
 ## 🎬 Demo
 
-**Question:** "How much protein in 1 cup cottage cheese?"
+**Question:** "what are the topics for civil service exam"
 
 **Answer:**
-> "According to the provided information, 1 cup of 1% milkfat cottage cheese contains **28 grams of protein**."
-> 
-> 📄 *Source: Nutrition_Guide.pdf (Page 1)*
+The topics for the UPSC Civil Services Examination are as follows:
 
-**Question:** "How do I build a rocket ship?" *(Not in documents)*
+Preliminary Examination:
+- General Studies Paper I (100 questions, 200 marks): Current events; Indian history and freedom struggle; Indian and world geography; Polity and governance; Economy and social development; Environment and ecology; General science.
+- CSAT Paper II (80 questions, 200 marks, qualifying with 33%): Comprehension; interpersonal skills; logical reasoning and analytical ability; decision making; basic numeracy; data interpretation (Class X level).
 
-**Answer:**
-> "I don't have information about that in the provided documents."
+Main Examination:
+- 9 papers including:
+  - Essay
+  - General Studies I-IV covering culture/history/geography/society; polity/governance/international relations; economy/agriculture/security/disaster management; ethics
+  - 2 Optional papers
+  - Indian language and English (qualifying)
+
+Interview:
+- Personality Test
+
+(Source: UPSC Civil Service Exam.pdf, Page: 1)
 
 ---
 
@@ -243,7 +252,7 @@ chunking:
 
 # Vector database
 vectordb:
-  collection_name: "fitness_docs"
+  collection_name: "exam_docs"
   persist_directory: "./vectorstore"
 
 # Retrieval
@@ -411,20 +420,8 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) file for
 
 ## 👨‍💼 About the Author
 
-**Nisarg Kadam**  
-Lead Agentic AI Architect | AI Trainer & Educator
-
-- 🏆 4x Global Hackathon Champion
-- 🎓 AI Builder Bootcamp Instructor
-- 🎤 International AI Keynote Speaker
-- 💼 Enterprise AI Architect (UBS, GSDC)
-
-### Connect With Me
-- 🔗 [LinkedIn](https://linkedin.com/in/nisargkadam)
-- 🎥 [YouTube - Cognithic AI Labs](https://youtube.com/@cognithicai)
-- 🌐 [GitHub](https://github.com/NisargKadam)
-
----
+**Bejoy S Krishnan**  
+AI Engineer
 
 ## 🙏 Acknowledgments
 
@@ -450,6 +447,4 @@ If this project helped you learn RAG systems, please ⭐ star the repository!
 
 **Happy Learning! 🚀**
 
-*Built with ❤️ for the AI community*
-#   R A G _ C o m p e t i t i v e _ E x a m _ A s s i s t a n t  
- 
+
